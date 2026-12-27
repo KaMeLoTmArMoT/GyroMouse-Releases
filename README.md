@@ -41,7 +41,16 @@ Download platform binaries from the [**Releases**](https://github.com/KaMeLoTmAr
 
 ---
 
-## 🌟 Latest Release Highlights (v0.21.0)
+## 🌟 Latest Release Highlights (v0.21.1)
+
+- 🎨 **Streamlined Web UI Dashboard**: Symmetric `Connection Status` and `Controls` cards with aligned dividers, collapsible `Advanced`, `Live Terminal`, and `Real-Time Telemetry` sections, cleaner `Approved Devices` card, and fixed slider accent styling.
+- 🔄 **Android Re-scan & Recent Servers**: Always-visible `Scan Again` button plus persistent recent-server history showing online and dimmed offline PCs with tap-to-verify, rename, and remove.
+- 🏷️ **PC Alias Support & Faster Reconnects**: Custom PC display names (PC Web UI + Android local overrides), explicit disconnect packet for instant mDNS restart, hidden Win32 cursor fix, and widget picker previews.
+- 🔧 **Updater & CI Fixes**: Include CI run number in Android update version comparisons, `stampver` v0.2.3 via `uv`, and workflow timeouts across all actions.
+
+---
+
+## 📜 Prior Release Highlights (v0.21.0)
 
 - 🖥️ **Multi-Monitor Display Topology**: Virtual desktop coordinate clamping and UIAutomation target scraping across secondary displays with negative coordinates and mixed layouts.
 - 🔒 **Active Session IP Pinning**: Zero-overhead source IP binding during active sessions to reject spoofed UDP packets on shared networks.
